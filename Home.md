@@ -1,1 +1,1 @@
-Welcome to the uniformity wiki!
+uniformity is a modularized Content Management System that runs on NodeJS and NPM. uniformity meant to be a blank slate and makes use of plugins via NPM to add and expand upon the little features that the CMS comes with.
