@@ -10,7 +10,7 @@ $ npm run plugin 'plugin-name'
 ## Manual Installation
 Under certain conditions such as no internet and creating/testing plugins, plugins can be installed manually without the use of npm or the plugin manager.
 
-All plugins are handled as node_modules and need to be simulated as such. The plugin manager works by loading the array of plugin names saved at `./config/pluginList.js`. This list require()s each named element and uniformity loads the where ever it is needed, as specified in the Plugin itself.
+All plugins are handled as node_modules and need to be simulated as such. The plugin manager works by loading the array of plugin names saved at `./config/pluginList.js`. This list require()s each named element and uniformity uses the Plugin where ever it is needed, as specified in the Plugin itself.
 
 In simple terms:
 
