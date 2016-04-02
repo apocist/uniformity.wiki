@@ -1,4 +1,4 @@
-###[[uniformity]]
+###[[Home]]
 
 ###[[Plugins]]
 - [[Plugin Installation]]
